@@ -1,0 +1,7 @@
+23/12/2026 08:30:41 PM Starting new HTTP connection (1): books.toscrape.com:80 
+23/12/2026 08:30:41 PM http://books.toscrape.com:80 "GET /index.html HTTP/1.1" 200 51294 
+23/12/2026 08:30:42 PM Invalid URL 'index.html': No scheme supplied. Perhaps you meant https://index.html? 
+23/12/2026 08:44:48 PM Starting new HTTP connection (1): books.toscrape.com:80 
+23/12/2026 08:44:49 PM http://books.toscrape.com:80 "GET /index.html HTTP/1.1" 200 51294 
+23/12/2026 09:01:38 PM Starting new HTTP connection (1): books.toscrape.com:80 
+23/12/2026 09:01:39 PM http://books.toscrape.com:80 "GET /index.html HTTP/1.1" 200 51294 

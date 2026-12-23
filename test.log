@@ -1,0 +1,3 @@
+INFO:root:This is info log
+WARNING:root:This is warning log
+ERROR:root:This is error log

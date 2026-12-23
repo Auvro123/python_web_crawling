@@ -14,7 +14,7 @@ print(len(text))
 # print(type(result))
 # print(result)
 
-category_pat = re.compile(r'<li>\s*<a href="(.*?)">(.*?)<',re.M |re.DOTALL)
+category_pat = re.compile(r'<li>\s*<a href="(.*?)">\s*(.*?)\s*<',re.M |re.DOTALL)
 result = re.findall(category_pat, text)
 print(len(result))
 
